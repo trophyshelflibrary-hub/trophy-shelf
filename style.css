@@ -1,0 +1,17 @@
+:root { color-scheme: light dark; --bg: #f6ecdc; --card: #fffaf1; --ink: #2b2118; --soft: #6b5b4b; --line: #e3d3ba; --link: #1f5f5b; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1d1814; --card: #27201a; --ink: #f1e7d8; --soft: #b8a892; --line: #40352a; --link: #7fc8c1; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+header img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18); }
+header p { margin: 0; color: var(--soft); }
+h1 { font-size: 1.7rem; line-height: 1.2; margin: 0; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.4rem; }
+p, ul { margin: 0.5rem 0; }
+ul { padding-left: 1.25rem; }
+a { color: var(--link); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0.9rem 1.1rem; margin: 1rem 0; }
+.card p { margin: 0; }
+nav, footer { color: var(--soft); font-size: 0.95rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
